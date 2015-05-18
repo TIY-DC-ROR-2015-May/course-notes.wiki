@@ -1,13 +1,13 @@
 # General
 
-`⌘+c` - copy
-`⌘+v` - paste
-`⌘+a` - select all
+* `⌘+c` - copy
+* `⌘+v` - paste
+* `⌘+a` - select all
 
 # iTerm2
 
-`⌘+enter` - toggle window fullscreen
-`⌘+d` - split pane vertical
-`⌘+shift+d` - split pane vertical
-`⌘+option+arrows` - focus on different pane
-`⌘+shift+enter` - toggle pane fullscreen
+* `⌘+enter` - toggle window fullscreen
+* `⌘+d` - split pane vertical
+* `⌘+shift+d` - split pane vertical
+* `⌘+option+arrows` - focus on different pane
+* `⌘+shift+enter` - toggle pane fullscreen
