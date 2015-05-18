@@ -12,3 +12,5 @@
 
 
 For more info and screen shots, check out this [tutorial at Tutsplus](http://computers.tutsplus.com/tutorials/screen-sharing-on-the-mac--mac-30736).
+
+Apple support docs: https://support.apple.com/kb/PH18689?locale=en_US&viewlocale=en_US
