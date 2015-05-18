@@ -2,17 +2,17 @@
 
 Replace `<file>` with the path to / name of the file you want to act on
 
-`ls` - list the contents of a directory
-`ls -al` - show hidden files, long-form view
-`pwd` - show path to current directory
-`cd <directory>` - change directory
-`cp <from> <to>` - copy
-`mv <from> <to>` - move (also used to rename)
-`rm <file>` - remove (delete) a file
-`rm -rf <directory>` - really really delete (:warning:)
-`cat <file>` - print contents of file to the terminal
-`less <file>` - open up a paged reader for a file
-`subl <file>` - open up a file in Sublime (_assuming you've set up command line extensions_)
+* `ls` - list the contents of a directory
+* `ls -al` - show hidden files, long-form view
+* `pwd` - show path to current directory
+* `cd <directory>` - change directory
+* `cp <from> <to>` - copy
+* `mv <from> <to>` - move (also used to rename)
+* `rm <file>` - remove (delete) a file
+* `rm -rf <directory>` - really really delete (:warning:)
+* `cat <file>` - print contents of file to the terminal
+* `less <file>` - open up a paged reader for a file
+* `subl <file>` - open up a file in Sublime (_assuming you've set up command line extensions_)
 
 ## Notes
 
