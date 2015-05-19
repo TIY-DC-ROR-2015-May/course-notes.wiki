@@ -30,6 +30,8 @@
 
 `.unshift`Adds objects to the front of self, moving other elements upwards. Opposite of shift.
 
+[(For push/pop/shift/unshift, I found this helpful)](http://www.reddit.com/r/jquery/comments/2zboe5/push_pop_shift_unshift_whats_an_easy_way_to/)
+
 `.join`
 
 ## Strings
