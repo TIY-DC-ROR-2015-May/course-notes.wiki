@@ -22,13 +22,13 @@
 
 `.first` The first item in the array
 
-`.push`
+`.push` Append - Pushes the object to the end of the array. Returns the array itself, so several appends can be chained together.
 
-`.pop`
+`.pop` Removes the last item from self and returns it, or returns nil if the array is empty. Opposite of push
 
-`.shift`
+`.shift` Removes the first element from self and returns it, shifting all other elements down by one. Opposite of unshift.
 
-`.unshift`
+`.unshift`Adds objects to the front of self, moving other elements upwards. Opposite of shift.
 
 `.join`
 
