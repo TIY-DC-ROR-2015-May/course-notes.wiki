@@ -1,0 +1,95 @@
+**about_array_assignment**
+	Jeff
+
+**about_arrays**
+	Bonnie
+
+**about_blocks**
+	Patrick
+
+**about_class_methods**
+	Polly
+
+**about_classes**
+	Rodney
+
+**about_constants**
+	Dru
+
+**about_control_statements**
+	Mark
+
+**about_dice_project**
+	Dirk
+
+**about_exceptions**
+	Polly
+
+**about_extra_credit**
+	Bella
+
+**about_hashes**
+	Rodney
+
+**about_inheritance**
+	Polly
+
+**about_iteration**
+	Jeff
+
+**about_java_interop**
+	James
+
+**about_keyword_arguments**
+	Dru
+
+**about_message_passing**
+	Dirk
+
+**about_methods**
+	Bella
+
+**about_modules**
+	Patrick
+
+**about_nil**
+	Mark
+
+**about_objects**
+	Dirk
+
+**about_open_classes**
+	Bella
+
+**about_proxy_object_project**
+	James
+
+**about_regular_expressions**
+	Patrick
+
+**about_sandwich_code**
+	Dru
+
+**about_scope**
+	Mark
+
+**about_scoring_project**
+	Dirk
+
+**about_strings**
+	Bonnie
+
+**about_symbols**
+	Polly
+
+**about_to_str**
+	Jeff
+
+**about_triangle_project**
+	Bella
+
+**about_true_and_false**
+	Patrick
+
+**about_variable_scope**
+	Dru
