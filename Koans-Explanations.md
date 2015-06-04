@@ -10,8 +10,8 @@
 **about_class_methods**
 	Polly
 
-**about_classes**
-	Rodney
+[**about_classes**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans---AboutClasses)
+	James
 
 **about_constants**
 	Dru
