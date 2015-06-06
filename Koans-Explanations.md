@@ -49,7 +49,7 @@
 [**about_methods**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-About_Methods)
 	Polly
 
-**about_modules**
+[**about_modules**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutModules)
 	Patrick
 
 **about_nil**
