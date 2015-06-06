@@ -31,7 +31,7 @@
 **about_hashes**
 	Rodney
 
-**about_inheritance**
+[**about_inheritance**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutInheritance)
 	Polly
 
 **about_iteration**
