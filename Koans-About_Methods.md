@@ -4,16 +4,16 @@ end```
 
 Creates a global method that takes two inputs a and b and returns the sum of the two, global means it can be called from anywhere.
 
-```class AboutMethods < Neo::Koan
+    class AboutMethods < Neo::Koan
 
-  def test_calling_global_methods
-    assert_equal 5, my_global_method(2,3)
-  end
+    def test_calling_global_methods
+      assert_equal 5, my_global_method(2,3)
+    end
 
-  def test_calling_global_methods_without_parentheses
-    result = my_global_method 2, 3
-    assert_equal 5, result
-  end```
+    def test_calling_global_methods_without_parentheses
+      result = my_global_method 2, 3
+      assert_equal 5, result
+    end
 This shows that from inside the class the global method can be called.  It is also showing that it's not always essential have parentheses around the arguements.  
 
  ``` # (NOTE: We are Using eval below because the example code is
