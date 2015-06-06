@@ -88,7 +88,7 @@
 **about_triangle_project**
 	Bella
 
-**about_true_and_false**
+[**about_true_and_false**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutTrueAndFalse)
 	Patrick
 
 **about_variable_scope**
