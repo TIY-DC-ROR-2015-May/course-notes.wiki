@@ -92,7 +92,8 @@ When you use the explicit return key word, that is what will get returned anythi
     end
 If you don't give an explicit return, the method will return the last thing that was evaluated.
 
-  ```def my_method_in_the_same_class(a, b)
+```
+  def my_method_in_the_same_class(a, b)
     a * b
   end
 
@@ -102,10 +103,12 @@ If you don't give an explicit return, the method will return the last thing that
 
   def test_calling_methods_in_same_class_with_explicit_receiver
     assert_equal 12, self.my_method_in_the_same_class(3,4)
-  end ```
+  end 
+```
 You can just call another method from inside your class, or you can call it on self (self is the class).  Either of these will work it will call the method.
 
-  ```def my_private_method
+```
+  def my_private_method
     "a secret"
   end
   private :my_private_method
@@ -119,11 +122,12 @@ You can just call another method from inside your class, or you can call it on s
       self.my_private_method
     end
     assert_match /private method/, exception.message
-  end ```
+  end 
+```
 When you make a private method you can't call it on an explicit receiver.
 
-
-  ```class Dog
+```
+  class Dog
     def name
       "Fido"
     end
@@ -146,5 +150,6 @@ When you make a private method you can't call it on an explicit receiver.
       rover.tail
     end
   end
-end ```
+end 
+```
 Outside of the class you can call public methods on an explicit receiver, but not a private method.  Private methods can not be seen outside the class.
