@@ -22,7 +22,7 @@
 **about_dice_project**
 	Dirk
 
-**about_exceptions**
+[**about_exceptions**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/About-Exceptions)
 	Polly
 
 **about_extra_credit**
