@@ -7,8 +7,8 @@
 **about_blocks**
 	Patrick
 
-[**about_methods**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-About_Methods)
-	Polly
+**about_class_methods**
+	Bella
 
 [**about_classes**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans---AboutClasses)
 	James
@@ -46,8 +46,8 @@
 **about_message_passing**
 	Dirk
 
-**about_methods**
-	Bella
+[**about_methods**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-About_Methods)
+	Polly
 
 **about_modules**
 	Patrick
