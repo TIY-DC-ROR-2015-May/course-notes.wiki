@@ -79,7 +79,7 @@
 **about_strings**
 	Bonnie
 
-**about_symbols**
+[**about_symbols**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutSymbols)
 	Polly
 
 **about_to_str**
