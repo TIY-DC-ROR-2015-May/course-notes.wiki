@@ -1,6 +1,7 @@
 ```def my_global_method(a,b)
   a + b
 end```
+
 Creates a global method that takes two inputs a and b and returns the sum of the two, global means it can be called from anywhere.
 
 ```class AboutMethods < Neo::Koan
