@@ -102,7 +102,7 @@ If you don't give an explicit return, the method will return the last thing that
 
   def test_calling_methods_in_same_class_with_explicit_receiver
     assert_equal 12, self.my_method_in_the_same_class(3,4)
-  end```
+  end ```
 You can just call another method from inside your class, or you can call it on self (self is the class).  Either of these will work it will call the method.
 
   ```def my_private_method
