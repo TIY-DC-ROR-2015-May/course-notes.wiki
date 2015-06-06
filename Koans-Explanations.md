@@ -7,7 +7,7 @@
 **about_blocks**
 	Patrick
 
-**about_methods**(https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-About_Methods)
+[**about_methods**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-About_Methods)
 	Polly
 
 [**about_classes**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans---AboutClasses)
