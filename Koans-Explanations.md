@@ -64,7 +64,7 @@
 **about_proxy_object_project**
 	James
 
-**about_regular_expressions**
+[**about_regular_expressions**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutRegularExpressions)
 	Patrick
 
 **about_sandwich_code**
