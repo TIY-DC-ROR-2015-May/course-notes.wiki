@@ -119,7 +119,7 @@ You can just call another method from inside your class, or you can call it on s
       self.my_private_method
     end
     assert_match /private method/, exception.message
-  end```
+  end ```
 When you make a private method you can't call it on an explicit receiver.
 
 
