@@ -4,7 +4,7 @@
 **about_arrays**
 	Bonnie
 
-**about_blocks**
+[**about_blocks**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutBlocks)
 	Patrick
 
 **about_class_methods**
