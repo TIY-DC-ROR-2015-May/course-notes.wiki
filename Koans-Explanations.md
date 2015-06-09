@@ -37,9 +37,6 @@
 **about_iteration**
 	Jeff
 
-**about_java_interop**
-	James
-
 **about_keyword_arguments**
 	Dru
 
@@ -61,7 +58,7 @@
 **about_open_classes**
 	Bella
 
-**about_proxy_object_project**
+[**about_proxy_object_project**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans---AboutProxyObjectProject)
 	James
 
 [**about_regular_expressions**](https://github.com/TIY-DC-ROR-2015-May/course-notes/wiki/Koans-AboutRegularExpressions)
