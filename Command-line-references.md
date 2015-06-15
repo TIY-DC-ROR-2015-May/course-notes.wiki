@@ -1,3 +1,5 @@
+More extensive reference [here](https://github.com/jlevy/the-art-of-command-line).
+
 ## Commands
 
 Replace `<file>` with the path to / name of the file you want to act on
