@@ -21,7 +21,7 @@ Other useful commands
   `* approval_messages
     master
     master_clean`
-* '$ git remote add [name_of_your_remote]' - Add a new remote for your branch
+* `$ git remote add [name_of_your_remote]` - Add a new remote for your branch
 * `$ git push origin [name_of_your_remote]` - Push changes from your commit into your branch
 * `$ git fetch [name_of_your_remote]` - Update your branch when the original branch from official repository has been updated
 * `$ git merge [name_of_your_remote]/develop` - If your branch is derivated from develop you need to do this to apply to merge change.
