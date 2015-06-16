@@ -16,7 +16,7 @@ Other useful commands
 
 ### Branching and merging
 * `$ git checkout -b [name_of_your_new_branch]` - Create the branch on your local machine and switch in this branch
-* `$ git push origin [name_of_your_new_branch]1 - Push the branch on github. When you want to commit something in your branch, be sure to be in your branch.
+* `$ git push origin [name_of_your_new_branch]` - Push the branch on github. When you want to commit something in your branch, be sure to be in your branch.
 * `$ git branch` - You can see all branches created by using this command. Which will show :
   `* approval_messages
     master
