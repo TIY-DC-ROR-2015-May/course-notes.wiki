@@ -28,3 +28,6 @@ Other useful commands
 * `$ git branch -d [name_of_your_new_branch]` - Delete a branch on your local filesystem
 * `$ git branch -D [name_of_your_new_branch]` - To force the deletion of local branch on your filesystem :
 * `$ git push origin :[name_of_your_new_branch]` - Delete the branch on github. The only difference is the : to say delete, you can do it too by using github interface to remove branch : https://help.github.com/articles/deleting-unused-branches.
+
+For when you didn't mean to push
+* https://github.com/blog/2019-how-to-undo-almost-anything-with-git
