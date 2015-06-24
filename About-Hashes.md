@@ -140,3 +140,21 @@ If you do not specify a default value for a new hash, as seen in hash1, the defa
     assert_equal true, hash[:one].object_id == hash[:two].object_id
   end
 ```
+
+Here a new hash is instantiated with a default value of an empty hash. When we look for keys we have not defined (:one and :two) it takes that default array and pushes (```<<```) the "uno" and "dos" into that array. Each time we are changing the same default array, not creating new ones. 
+
+```
+
+  def test_default_value_with_block
+    hash = Hash.new {|hash, key| hash[key] = [] }
+
+    hash[:one] << "uno"
+    hash[:two] << "dos"
+
+    assert_equal ["uno"], hash[:one]
+    assert_equal ["dos"], hash[:two]
+    assert_equal [], hash[:three]
+  end
+```
+
+Here because we are making the default value a block, so when we push "uno" onto hash[:one], we are creating key-value pair where :one is the key and value is an array containing the string "uno."
