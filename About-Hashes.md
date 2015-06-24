@@ -55,7 +55,8 @@ end
 
 If you want to change a value within the hash, you use the square brackets around the key, and then use the single equal sign to assign the new value. 
 
-``` def test_hash_is_unordered
+``` 
+  def test_hash_is_unordered
     hash1 = { :one => "uno", :two => "dos" }
     hash2 = { :two => "dos", :one => "uno" }
 
