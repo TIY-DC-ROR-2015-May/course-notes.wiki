@@ -3,7 +3,8 @@
     assert_equal Hash, empty_hash.class
     assert_equal({}, empty_hash)
     assert_equal 0, empty_hash.size
-  end ```
+  end
+ ```
 There are two ways to make a new hash; ```Hash.new``` and ```{}``` 
 Both will have a default size of 0.
 
@@ -11,7 +12,8 @@ Both will have a default size of 0.
   def test_hash_literals
     hash = { :one => "uno", :two => "dos" }
     assert_equal 2, hash.size
-  end```
+  end
+```
 Hash size counts the number of key-value pairs.
 
 ```
@@ -20,7 +22,8 @@ Hash size counts the number of key-value pairs.
     assert_equal "uno", hash[:one]
     assert_equal "dos", hash[:two]
     assert_equal nil, hash[:doesnt_exist]
-  end ```
+  end 
+```
 If you want to get to a particular value in a hash, then you put the key inside the square brackets. If you search for a key that does not exist, it will return nil.
 
 ```def test_accessing_hashes_with_fetch
@@ -29,7 +32,8 @@ If you want to get to a particular value in a hash, then you put the key inside 
     assert_raise(KeyError) do
       hash.fetch(:doesnt_exist)
     end
-  end ```
+  end 
+```
 However, if you use the ```fetch``` method (instead of square brackets) and search for a key that does not exist, it will raise a KeyError. So if you want to be alerted when a key does not exist in the hash, you may want to use ```fetch```.
 
 ```  def test_changing_hashes
